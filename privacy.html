@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>개인정보 처리방침 — EPTA Simulator</title>
+  <meta name="description" content="EPTA Simulator 개인정보 처리방침. 음성 데이터는 기기 내에서만 처리되며 시나리오 종료 시 즉시 삭제됩니다.">
+  <style>
+    :root {
+      --navy: #0B1A4D;
+      --navy-light: #1E40AF;
+      --cyan: #0EA5E9;
+      --bg: #ffffff;
+      --text: #0F172A;
+      --muted: #64748B;
+      --border: #E2E8F0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { -webkit-font-smoothing: antialiased; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Helvetica Neue", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.7;
+    }
+    header.top {
+      background: linear-gradient(135deg, var(--navy-light) 0%, var(--navy) 100%);
+      color: white;
+      padding: 40px 24px;
+    }
+    header.top .inner {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    header.top a {
+      color: rgba(255, 255, 255, 0.7);
+      text-decoration: none;
+      font-size: 0.85rem;
+    }
+    header.top h1 {
+      font-size: 1.875rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin-top: 8px;
+    }
+    .updated {
+      font-size: 0.85rem;
+      opacity: 0.75;
+      margin-top: 8px;
+    }
+    main {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+    section { margin-bottom: 36px; }
+    h2 {
+      font-size: 1.375rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 12px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid var(--border);
+    }
+    h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-top: 20px;
+      margin-bottom: 8px;
+      color: var(--navy);
+    }
+    p { margin-bottom: 12px; }
+    ul, ol { padding-left: 24px; margin-bottom: 12px; }
+    li { margin-bottom: 6px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 20px;
+      font-size: 0.95rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+    }
+    th {
+      background: #F8FAFC;
+      font-weight: 600;
+    }
+    code { font-family: ui-monospace, SFMono-Regular, "SF Mono", Consolas, monospace; font-size: 0.9em; background: #F1F5F9; padding: 2px 6px; border-radius: 4px; }
+    a { color: var(--cyan); }
+    a:hover { text-decoration: underline; }
+    hr.lang { border: none; border-top: 1px solid var(--border); margin: 56px 0 32px; }
+    h1.en {
+      font-size: 1.5rem;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .footer-nav {
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+      margin-top: 56px;
+      text-align: center;
+    }
+    .footer-nav a { margin: 0 12px; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="inner">
+      <a href="index.html">← EPTA Simulator</a>
+      <h1>개인정보 처리방침</h1>
+      <p class="updated">최종 수정일: 2026년 5월 3일</p>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <p>EPTA Simulator(이하 "본 앱")는 사용자의 개인정보를 소중하게 다루며, 「개인정보 보호법」 및 관련 법령을 준수합니다. 본 처리방침은 본 앱이 어떤 정보를 처리하고 어떻게 보호하는지 설명합니다.</p>
+    </section>
+
+    <section>
+      <h2>1. 수집하는 정보</h2>
+      <h3>1.1. 음성 녹음 데이터 (마이크)</h3>
+      <ul>
+        <li><strong>수집 항목:</strong> 시나리오 학습 중 사용자가 녹음한 답변 음성</li>
+        <li><strong>수집 목적:</strong> 표준 답변과 비교 학습, 사용자가 자신의 답변을 즉시 다시 듣기</li>
+        <li><strong>저장 위치:</strong> 사용자 기기 내부 저장소 (<code>~/Documents/recordings/</code>)</li>
+        <li><strong>보관 기간:</strong> 시나리오 종료 즉시 자동 삭제. 영구 저장하지 않음.</li>
+        <li><strong>외부 전송:</strong> 외부 서버로 전송하지 않음</li>
+      </ul>
+
+      <h3>1.2. 음성 인식 결과 (Speech Recognition)</h3>
+      <ul>
+        <li><strong>처리 방식:</strong> Apple iOS 내장 Speech Recognition 프레임워크 사용</li>
+        <li><strong>외부 전송 가능성:</strong> Apple Speech Recognition은 iOS 시스템에 따라 일부 음성 인식 작업을 Apple 서버에서 처리할 수 있습니다. 이는 Apple의 개인정보처리방침에 따릅니다 (<a href="https://www.apple.com/legal/privacy" target="_blank" rel="noopener">apple.com/legal/privacy</a>).</li>
+        <li><strong>본 앱이 별도로 음성을 외부 서버로 전송하지 않습니다.</strong></li>
+      </ul>
+
+      <h3>1.3. 학습 진행 상황</h3>
+      <ul>
+        <li><strong>수집 항목:</strong> 시나리오별 시작/완료 횟수, 누적 학습 시간, 즐겨찾기, 자가 평가 점수</li>
+        <li><strong>저장 위치:</strong> 사용자 기기 내부 (UserDefaults)</li>
+        <li><strong>외부 전송:</strong> 외부 서버로 전송하지 않음</li>
+      </ul>
+
+      <h3>1.4. 학습 콘텐츠 다운로드</h3>
+      <ul>
+        <li><strong>항목:</strong> 시나리오 텍스트, phraseology 표현 등 학습 콘텐츠</li>
+        <li><strong>출처:</strong> Supabase 서버에서 read-only로 다운로드</li>
+        <li><strong>개인 식별 정보 송신:</strong> 없음 (anon 권한, 사용자 식별자 송신 없음)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. 수집하지 않는 정보</h2>
+      <p>본 앱은 다음 정보를 <strong>수집하지 않습니다</strong>:</p>
+      <ul>
+        <li>이름, 이메일, 전화번호 등 연락처</li>
+        <li>위치 정보 (GPS)</li>
+        <li>연락처/사진/캘린더 등 기기 데이터</li>
+        <li>광고 식별자 (IDFA)</li>
+        <li>사용 분석 데이터 (analytics, telemetry)</li>
+        <li>결제 정보 (앱 내 구매 없음)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. 정보의 이용 목적</h2>
+      <ol>
+        <li><strong>사용자 자신의 답변 재생 및 표준 답변 비교</strong> — 음성 녹음</li>
+        <li><strong>학습 진행 상황 추적</strong> — 본인 기기 내에서 표시</li>
+        <li><strong>앱 기능 제공</strong> — 학습 콘텐츠 표시</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>4. 정보의 제3자 제공</h2>
+      <p>본 앱은 사용자 정보를 제3자에게 제공하지 않습니다.</p>
+      <p>다음의 경우는 예외입니다:</p>
+      <ul>
+        <li>사용자가 명시적으로 동의한 경우</li>
+        <li>법령에 의해 요구되는 경우</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. 정보의 보관 및 파기</h2>
+      <table>
+        <thead>
+          <tr><th>항목</th><th>보관 위치</th><th>파기 시점</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>음성 녹음</td><td>기기 저장소</td><td>시나리오 종료 시 즉시 삭제</td></tr>
+          <tr><td>학습 진행 상황</td><td>기기 UserDefaults</td><td>사용자가 "모든 진행 기록 삭제" 선택 시 / 앱 삭제 시</td></tr>
+          <tr><td>음성 인식 결과</td><td>메모리 (저장 안 함)</td><td>시나리오 종료 시</td></tr>
+        </tbody>
+      </table>
+      <p>앱 삭제 시 모든 로컬 데이터가 함께 삭제됩니다.</p>
+    </section>
+
+    <section>
+      <h2>6. 사용자 권리</h2>
+      <ul>
+        <li><strong>수집 거부:</strong> iOS 설정 → EPTA Simulator → 마이크/음성 인식 권한 거부 (단, 학습 기능 사용 불가)</li>
+        <li><strong>삭제:</strong> 앱 내 "진행 상황" 탭 → "모든 진행 기록 삭제"</li>
+        <li><strong>앱 삭제:</strong> 모든 로컬 데이터가 즉시 삭제됨</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. 권한 사용 안내</h2>
+      <table>
+        <thead>
+          <tr><th>권한</th><th>사용 목적</th><th>거부 시</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>마이크 (Microphone)</td><td>시나리오 답변 녹음</td><td>답변 녹음 불가 (다른 학습 기능은 정상)</td></tr>
+          <tr><td>음성 인식 (Speech Recognition)</td><td>녹음을 텍스트로 변환해 답변 검토</td><td>답변 텍스트 비교 불가</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>8. 보안</h2>
+      <ul>
+        <li>음성 녹음 파일은 iOS 기본 sandbox로 보호됩니다.</li>
+        <li>본 앱은 사용자의 음성 데이터를 외부 서버로 전송하지 않습니다.</li>
+        <li>학습 콘텐츠 다운로드는 Supabase HTTPS를 통해 이루어집니다.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>9. 아동 정보</h2>
+      <p>본 앱은 만 14세 미만 아동의 개인정보를 알면서 수집하지 않습니다. 학습 대상은 조종사 / 관제사 / 항공 학과 학생 등 성인 위주이지만, 콘텐츠는 4+ 등급으로 분류됩니다.</p>
+    </section>
+
+    <section>
+      <h2>10. 처리방침 변경</h2>
+      <p>본 처리방침은 법령 또는 서비스 변경에 따라 수정될 수 있습니다. 변경 시 앱 업데이트 또는 본 페이지를 통해 안내합니다.</p>
+    </section>
+
+    <section>
+      <h2>11. 문의처</h2>
+      <p>개인정보 처리에 관한 문의:</p>
+      <ul>
+        <li>이메일: <a href="support.html">support 페이지 참조</a></li>
+        <li>응답: 영업일 기준 7일 이내</li>
+      </ul>
+    </section>
+
+    <hr class="lang">
+
+    <h1 class="en">EPTA Simulator Privacy Policy (English)</h1>
+    <p class="updated" style="color: var(--muted)">Last updated: May 3, 2026</p>
+
+    <section style="margin-top: 24px;">
+      <p>EPTA Simulator ("the App") respects your privacy and complies with applicable data protection laws.</p>
+    </section>
+
+    <section>
+      <h2>1. Information We Collect</h2>
+      <h3>1.1 Voice Recordings</h3>
+      <ul>
+        <li><strong>Collected:</strong> Audio recordings of your responses during scenario practice.</li>
+        <li><strong>Purpose:</strong> Compare with model answers; replay your own response.</li>
+        <li><strong>Storage:</strong> Local device only (<code>~/Documents/recordings/</code>).</li>
+        <li><strong>Retention:</strong> Deleted automatically when the scenario ends. Never permanently stored.</li>
+        <li><strong>Transmission:</strong> Never sent to any external server.</li>
+      </ul>
+
+      <h3>1.2 Speech Recognition</h3>
+      <ul>
+        <li><strong>Method:</strong> Apple Speech Recognition (iOS built-in).</li>
+        <li><strong>Note:</strong> Apple may process some speech recognition tasks on Apple servers per Apple's policy: <a href="https://www.apple.com/legal/privacy" target="_blank" rel="noopener">apple.com/legal/privacy</a></li>
+        <li><strong>The App itself does not transmit voice data to any external server.</strong></li>
+      </ul>
+
+      <h3>1.3 Learning Progress</h3>
+      <ul>
+        <li><strong>Collected:</strong> Per-scenario start/completion counts, total study time, favorites, self-evaluation scores.</li>
+        <li><strong>Storage:</strong> Local device (UserDefaults).</li>
+        <li><strong>Transmission:</strong> Never sent externally.</li>
+      </ul>
+
+      <h3>1.4 Content Downloads</h3>
+      <ul>
+        <li><strong>Item:</strong> Scenarios, phraseology entries.</li>
+        <li><strong>Source:</strong> Supabase, read-only, with no user identifier.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. Information We Do Not Collect</h2>
+      <ul>
+        <li>Contact info, location, contacts, photos, calendar.</li>
+        <li>Advertising identifiers (IDFA).</li>
+        <li>Analytics/telemetry.</li>
+        <li>Payment info (no in-app purchases).</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Sharing</h2>
+      <p>We do not share your information with third parties.</p>
+    </section>
+
+    <section>
+      <h2>4. Retention</h2>
+      <table>
+        <thead>
+          <tr><th>Item</th><th>Storage</th><th>Deletion</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Voice recordings</td><td>Local</td><td>When scenario ends</td></tr>
+          <tr><td>Learning progress</td><td>Local UserDefaults</td><td>User-initiated reset / app uninstall</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>5. User Rights</h2>
+      <ul>
+        <li>Revoke microphone / speech recognition permission in iOS Settings.</li>
+        <li>Delete all progress in-app: Progress tab → "Reset all progress".</li>
+        <li>Delete the app to remove all local data.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Permissions</h2>
+      <table>
+        <thead>
+          <tr><th>Permission</th><th>Purpose</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Microphone</td><td>Record your scenario responses</td></tr>
+          <tr><td>Speech Recognition</td><td>Convert your responses to text for review</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>7. Children</h2>
+      <p>The App does not knowingly collect personal information from children under 14. Content is rated 4+; the target audience is adult pilots, controllers, and aviation students.</p>
+    </section>
+
+    <section>
+      <h2>8. Changes</h2>
+      <p>This policy may be updated. Material changes will be communicated in-app or on this page.</p>
+    </section>
+
+    <section>
+      <h2>9. Contact</h2>
+      <p>Questions: see <a href="support.html">support page</a>. Response within 7 business days.</p>
+    </section>
+
+    <nav class="footer-nav">
+      <a href="index.html">홈</a>
+      <a href="support.html">지원 / 문의</a>
+    </nav>
+  </main>
+</body>
+</html>
